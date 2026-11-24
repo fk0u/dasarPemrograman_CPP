@@ -1,0 +1,5 @@
+Customer : Rehan
+PC       : PC-01
+Duration : 2 jam
+Total    : Rp 10000
+-----------------------------
